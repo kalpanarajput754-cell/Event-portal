@@ -1,0 +1,76 @@
+/* Basic reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #f4f4f9; color: #222; }
+
+/* Header and menu */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 30px;
+  background: #3b1d82;
+  color: white;
+}
+nav a { color: white; text-decoration: none; margin-left: 20px; }
+nav a:hover { color: #ffd54f; }
+#menuBtn { display: none; background: none; border: none; color: white; font-size: 26px; cursor: pointer; }
+
+/* Top banner */
+.hero { text-align: center; padding: 60px 20px; background: #6a3fd1; color: white; }
+.hero p { margin: 10px 0; }
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 25px;
+  background: #ffd54f;
+  color: #222;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+main { max-width: 900px; margin: auto; padding: 25px; min-height: 70vh; }
+h1, main h2 { margin: 15px 0; }
+ul { padding-left: 20px; line-height: 1.8; }
+
+/* Schedule table */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+th { background: #3b1d82; color: white; }
+
+/* Cards and gallery */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+.card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px #0002; }
+.photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+  font-size: 50px;
+  background: #ded4f7;
+  border-radius: 8px;
+}
+.photo span { font-size: 16px; }
+
+/* Form */
+form { max-width: 450px; }
+label { display: block; margin-top: 12px; }
+input, select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #aaa; border-radius: 5px; }
+#message { margin-top: 12px; font-weight: bold; }
+
+footer { text-align: center; padding: 15px; background: #222; color: white; }
+
+/* Mobile view */
+@media (max-width: 700px) {
+  #menuBtn { display: block; }
+  nav { display: none; width: 100%; }
+  nav.show { display: block; }
+  nav a { display: block; margin: 10px 0; }
+  .grid { grid-template-columns: 1fr; }
+  th, td { padding: 6px; font-size: 13px; }
+}
